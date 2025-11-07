@@ -15,8 +15,6 @@ This project focuses on smooth user interaction, responsive gameplay logic, and 
 
 ![Gameplay Screen](./game-image.png)
 
-
-<<<<<<< HEAD
 ---
 
 ## 🎮 Features
@@ -47,8 +45,6 @@ This project focuses on smooth user interaction, responsive gameplay logic, and 
    ```bash
    cd rock-paper-scissors
    ```
-=======
->>>>>>> 228543497358672615a9690e45c3fe6d50cc4891
 
 3. **Open the `index.html` file in your browser:**
    ```bash
